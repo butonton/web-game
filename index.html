@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+</head>
+<body>
+    
+    <div class="wrap" id="wrap">
+        <p id="version">version 1.0.0</p>
+        <!-- wrap -->
+        <!-- Main Menu -->
+         <div class="mainMenu" id="mainMenu">
+
+             <div class="btnContainer">
+                <button id="StartGame">Start</button>
+                <button id="btnSettings">settings</button>
+             </div>
+
+         </div>
+         <!-- pre-gamePreparation -->
+         <div class="preGamePreparation" id="preGamePreparation">
+
+                <div class="canvas">
+
+                    <div class="players">
+
+                        <div class="changeP1 change">
+
+                            <h2>Player 1</h2>
+                            <div class="fakePlayer1" id="fakePlayer1"></div>
+                            <div class="castome">
+                                <div class="bgColor">
+                                    <p>bgColor</p>
+                                    <input id="bgColor1" type="color">
+                                </div>
+                                <div class="outlineColor">
+                                    <p>outline <br> color</p>
+                                    <input id="outlineColor1" type="color">
+                                </div>
+                            </div>
+                            
+
+                        </div>
+
+
+
+
+                        <div class="changeP2 change">
+
+                            <h2>Player 2</h2>
+                            <div class="fakePlayer2" id="fakePlayer2"></div>
+                            <div class="castome">
+                                <div class="bgColor">
+                                    <p>bgColor</p>
+                                    <input id="bgColor2" type="color">
+                                </div>
+                                <div class="outlineColor">
+                                    <p>outline <br> color</p>
+                                    <input id="outlineColor2" type="color">
+                                </div>
+                            </div>
+                        </div>
+                    
+                </div>
+                <div class="btnContainer-back/play">
+                    <button id="backToMenu">Back</button>
+                    <button id="Play">Play</button>
+                </div>
+               
+                
+            </div>
+         </div>
+         <!-- setttings \/-->
+        <div class="settings" id="settings">
+            <div class="settingsBtnContainer"><button id="goToMenu" class="goToMenu">Back</button></div>
+            <div class="box">
+
+                <div class="settingsColors setSettings">
+
+                     <div class="setBgColor set">background color<input id="setBgColor" type="color"></div>
+                     <div class="setBtnColor set">buttons color<input id="setBtnColor" type="color"></div>
+                    <div class="setBoardColor set">score Board bgColor <input id="setBgBoardColor" type="color"></div>
+                </div>
+
+                <div class="sliderSetings setSettings">
+                    <div class="setVolume set">Volume<input id="setVolume" type="range" min="1" max="100"></div>
+                    <div class="setVisibleBoard set">Visible board <input type="range" id="setVisibleBoard"></div>
+                    <div class="maxScore"> 
+                        <h3>Max Score</h3>
+                        <div class="selectMaxScoreBox">
+                            <div class=" selectMaxScore" id="maxScore5">5</div>
+                            <div class=" selectMaxScore" id="maxScore10">10</div>
+                            <div class=" selectMaxScore" id="maxScore15">15</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+         <div class="mainGame" id="mainGame">
+            <div class="scoreBoard"  id="scoreBoard">
+                <span id="p2">0</span> : <span id="p1">0</span>
+               
+            </div>
+             <p>p = close game</p>
+
+            
+
+            <div class="player1" id="player1"></div>
+            <div class="player2" id="player2"></div>
+            <div class="target" id="target"></div>
+
+        </div>
+        <!-- wrap -->
+    </div>
+
+
+
+    <script src="main.js"></script>
+</body>
+</html>
